@@ -24,4 +24,68 @@ To help protect India's oral traditions by giving villagers, students and resear
 | Area | Technology |
 |---|---|
 | Frontend | React 19 (Create React App) |
-| Speech-to-text |
+| Speech-to-text | Web Speech API (`webkitSpeechRecognition`) |
+| Language detection | franc-min |
+| Styling | CSS |
+
+> **Note:** stories are currently stored in the browser session and are lost on refresh. Saving them to a database is the next step (see Roadmap).
+
+## Getting Started
+
+**Prerequisites:** Node.js and npm
+
+```bash
+git clone https://github.com/Yashika19-2004/FolkTales-Project.git
+cd FolkTales-Project/client
+npm install
+npm start
+```
+
+Open http://localhost:3000. Voice input works best in **Chrome** or **Edge**.
+
+## Project Structure
+
+```
+FolkTales-Project/
+└── client/
+    ├── public/
+    └── src/
+        ├── App.js
+        └── components/
+            ├── SubmitStory.js   # form, voice input, language check
+            └── StoryList.js     # list of submitted stories
+```
+
+## Roadmap
+
+- [ ] Node.js + Express backend with MongoDB to save stories
+- [ ] Search and filter by category and language
+- [ ] Text-to-speech playback for low-literacy users
+- [ ] Automatic category suggestions using NLP
+- [ ] Telugu → English translation
+- [ ] Regional map of collected stories
+
+## Team
+
+| Name | Role | Swecha Profile |
+|---|---|---|
+| Yashika Bagam | Project Lead & Developer | [@Yashika](https://code.swecha.org/Yashika) |
+| Sushma | UI/UX Design | [@sushma16](https://code.swecha.org/sushma16) |
+| Nishitha | Voice/AI Integration | [@Nishitha04](https://code.swecha.org/Nishitha04) |
+| Asma | Content Curator & Community Outreach | [@mohdasma](https://code.swecha.org/mohdasma) |
+| Shaheen | Documentation & Deployment | [@Shaheen](https://code.swecha.org/Shaheen) |
+
+## Acknowledgements
+
+- Swecha Summer of AI 2025
+- Contributors from rural communities who shared their stories
+
+## License
+
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+<div align="center">
+
+**"Every village has a voice. Every proverb holds wisdom. Every tale deserves to live on."**
+
+</div>
